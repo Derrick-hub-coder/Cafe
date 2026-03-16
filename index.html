@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Darento Hotel</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(120deg,#8B0000,#1e1e1e);
+color:white;
+overflow-x:hidden;
+}
+
+/* Navigation */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0px;
+background:rgba(0,0,0,0.6);
+position:fixed;
+width:100%;
+top:0;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:gold;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* Hero Section */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+/* Moving Title */
+
+.hero h1{
+font-size:60px;
+animation:slideDown 2s ease;
+}
+
+.hero p{
+font-size:22px;
+animation:fadeIn 4s ease;
+}
+
+/* Button */
+
+.btn{
+margin-top:20px;
+padding:15px 35px;
+background:gold;
+border:none;
+font-size:18px;
+cursor:pointer;
+border-radius:30px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.1);
+}
+
+/* Floating Shapes */
+
+.circle{
+position:absolute;
+border-radius:50%;
+opacity:0.3;
+animation:float 8s infinite linear;
+}
+
+.circle1{
+width:120px;
+height:120px;
+background:gold;
+top:70%;
+left:10%;
+}
+
+.circle2{
+width:200px;
+height:200px;
+background:white;
+top:20%;
+left:80%;
+animation-duration:12s;
+}
+
+.circle3{
+width:90px;
+height:90px;
+background:gold;
+top:40%;
+left:60%;
+animation-duration:10s;
+}
+
+/* Animations */
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-60px);}
+100%{transform:translateY(0);}
+}
+
+@keyframes slideDown{
+0%{transform:translateY(-80px); opacity:0;}
+100%{transform:translateY(0); opacity:1;}
+}
+
+@keyframes fadeIn{
+0%{opacity:0;}
+100%{opacity:1;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Darento Hotel</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="orders.html">Orders</a>
+<a href="contacts.html">contacts</a>
+
+</nav>
+
+</header>
+
+
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
+<div class="circle circle3"></div>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<h1>Welcome to Darento Hotel</h1>
+
+<p>Luxury Rooms • Delicious Meals • Perfect Service</p>
+
+<button class="btn" onclick="location.href='Services.html'">
+Order Food
+</button>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Darento Hotel Contact</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+color:white;
+
+background-image:url("hotel-background.jpg");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+overflow-x:hidden;
+}
+
+/* Dark overlay for readability */
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+z-index:-1;
+}
+
+/* Navigation */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0px;
+background:rgba(0,0,0,0.7);
+position:fixed;
+width:100%;
+top:0;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:gold;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* Contact Section */
+.contact{
+padding-top:120px;
+text-align:center;
+}
+
+.contact h1{
+font-size:50px;
+margin-bottom:20px;
+animation:fadeIn 2s;
+}
+
+.info{
+margin-bottom:40px;
+font-size:20px;
+line-height:1.8;
+}
+
+/* Contact Form */
+form{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+input, textarea{
+width:300px;
+padding:12px;
+margin:10px;
+border:none;
+border-radius:8px;
+}
+
+button{
+padding:12px 25px;
+background:gold;
+border:none;
+font-size:16px;
+cursor:pointer;
+border-radius:20px;
+transition:0.3s;
+}
+
+button:hover{
+background:white;
+color:black;
+}
+
+/* Floating Objects */
+.circle{
+position:absolute;
+border-radius:50%;
+opacity:0.3;
+animation:float 10s infinite linear;
+}
+
+.circle1{
+width:120px;
+height:120px;
+background:gold;
+top:80%;
+left:10%;
+}
+
+.circle2{
+width:200px;
+height:200px;
+background:white;
+top:20%;
+left:85%;
+}
+
+.circle3{
+width:100px;
+height:100px;
+background:gold;
+top:50%;
+left:65%;
+}
+
+/* Animations */
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-60px);}
+100%{transform:translateY(0);}
+}
+
+@keyframes fadeIn{
+0%{opacity:0;}
+100%{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Darento Hotel</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contacts.html">Contacts</a>
+</nav>
+</header>
+
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
+<div class="circle circle3"></div>
+
+<section class="contact">
+<h1>Contact Us</h1>
+
+<div class="info">
+<p>📍 Location: Sifa Gardens, Kutus, Kenya</p>
+<p>📞 Phone: +254 768740584</p>
+<p>📧 Email: info@darentohotel.com</p>
+</div>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" rows="5" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+</body>
+</html>

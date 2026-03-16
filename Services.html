@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Darento Hotel Orders</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+color:white;
+
+background-image:url("hotel-background.jpg");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+overflow-x:hidden;
+}
+
+/* Dark overlay */
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+z-index:-1;
+}
+
+/* Navigation */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0px;
+background:rgba(0,0,0,0.7);
+position:fixed;
+width:100%;
+top:0;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:gold;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* Orders Section */
+
+.orders{
+padding-top:120px;
+text-align:center;
+}
+
+.orders h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+/* Food Grid */
+
+.menu{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:20px;
+}
+
+.item{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(6px);
+padding:20px;
+width:220px;
+border-radius:15px;
+transition:0.4s;
+}
+
+.item:hover{
+transform:scale(1.05);
+background:rgba(255,255,255,0.25);
+}
+
+.item h3{
+color:gold;
+}
+
+/* Order Form */
+
+form{
+margin-top:40px;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+input, select, textarea{
+width:300px;
+padding:10px;
+margin:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:12px 25px;
+background:gold;
+border:none;
+font-size:16px;
+cursor:pointer;
+border-radius:20px;
+}
+
+button:hover{
+background:white;
+}
+
+/* Floating objects */
+
+.circle{
+position:absolute;
+border-radius:50%;
+opacity:0.3;
+animation:float 10s infinite linear;
+}
+
+.circle1{
+width:120px;
+height:120px;
+background:gold;
+top:80%;
+left:10%;
+}
+
+.circle2{
+width:200px;
+height:200px;
+background:white;
+top:20%;
+left:85%;
+}
+
+.circle3{
+width:100px;
+height:100px;
+background:gold;
+top:50%;
+left:65%;
+}
+
+/* Animation */
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-60px);}
+100%{transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Darento Hotel</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contacts.html">Contacts</a>
+</nav>
+
+</header>
+
+
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
+<div class="circle circle3"></div>
+
+<section class="orders">
+
+<h1>Order Food & Services</h1>
+
+<div class="menu">
+
+<!-- Fast Foods -->
+
+<div class="item"><h3>Burger</h3><p>Beef burger with fries</p></div>
+<div class="item"><h3>Pizza</h3><p>Cheese pizza with toppings</p></div>
+<div class="item"><h3>Hot Dog</h3><p>Grilled hotdog with sauce</p></div>
+<div class="item"><h3>Chicken Wings</h3><p>Spicy fried wings</p></div>
+
+<!-- Main Meals -->
+
+<div class="item"><h3>Chicken & Chips</h3></div>
+<div class="item"><h3>Beef Steak</h3></div>
+<div class="item"><h3>Fish & Rice</h3></div>
+<div class="item"><h3>Ugali & Nyama</h3></div>
+
+<!-- Drinks -->
+
+<div class="item"><h3>Soda</h3></div>
+<div class="item"><h3>Fresh Juice</h3></div>
+<div class="item"><h3>Coffee</h3></div>
+<div class="item"><h3>Milkshake</h3></div>
+
+<!-- Desserts -->
+
+<div class="item"><h3>Ice Cream</h3></div>
+<div class="item"><h3>Cake</h3></div>
+<div class="item"><h3>Chocolate Muffin</h3></div>
+
+<!-- Services -->
+
+<div class="item"><h3>Luxury Room Booking</h3></div>
+<div class="item"><h3>Conference Room</h3></div>
+<div class="item"><h3>Room Service</h3></div>
+<div class="item"><h3>Bar & Drinks</h3></div>
+
+</div>
+
+<!-- Order Form -->
+
+<form>
+
+<h2>Place Your Order</h2>
+
+<input type="text" placeholder="Your Name">
+
+<input type="text" placeholder="Phone Number">
+
+<select>
+
+<option>Select Item</option>
+<option>Burger</option>
+<option>Pizza</option>
+<option>Chicken & Chips</option>
+<option>Fish & Rice</option>
+<option>Soda</option>
+<option>Coffee</option>
+<option>Ice Cream</option>
+<option>Luxury Room</option>
+
+</select>
+
+<input type="number" placeholder="Quantity">
+
+<textarea placeholder="Special Instructions"></textarea>
+
+<button type="submit">Submit Order</button>
+
+</form>
+
+</section>
+
+</body>
+
+</html>
